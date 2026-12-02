@@ -58,7 +58,7 @@ svg { width: 20px; height: 20px; flex: none; }
 .container { width: 100%; max-width: var(--container); margin: 0 auto; padding-left: var(--gutter); padding-right: var(--gutter); }
 .only-m { display: inline-flex; }
 .only-d { display: none !important; }
-@media (min-width: 960px) {
+@media (min-width: 1080px) {
   .only-m { display: none !important; }
   .only-d { display: flex !important; }
 }
