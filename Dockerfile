@@ -1,9 +1,11 @@
 FROM nginx:alpine
 
-# Site estático da La Salvezza (um único ficheiro HTML com tudo embebido)
+# Site estático da La Salvezza
 COPY index.html /usr/share/nginx/html/index.html
+COPY assets/ /usr/share/nginx/html/assets/
+COPY img/ /usr/share/nginx/html/img/
 
-# Pequena configuração: gzip + cache + fallback para index.html
+# gzip + cache + fallback para index.html
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 
 EXPOSE 80
